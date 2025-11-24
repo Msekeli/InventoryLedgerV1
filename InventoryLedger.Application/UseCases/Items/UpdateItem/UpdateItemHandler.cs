@@ -1,12 +1,18 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using InventoryLedger.Domain.Interfaces;
 
-namespace InventoryLedger.Application.UseCases.Items.UpdateItem
+namespace InventoryLedger.Application.UseCases.Items.UpdateItem;
+
+public class UpdateItemHandler
 {
-    internal class UpdateItemHandler
+    private readonly IItemRepository _itemRepository;
+
+    public UpdateItemHandler(IItemRepository itemRepository)
     {
+        _itemRepository = itemRepository;
+    }
+
+    public async Task<UpdateItemResponse> HandleAsync(UpdateItemRequest request)
+    {
+        return new UpdateItemResponse();
     }
 }

@@ -1,12 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using InventoryLedger.Domain.Entities;
 
-namespace InventoryLedger.Domain.Interfaces
+namespace InventoryLedger.Domain.Interfaces;
+
+public interface IItemRepository
 {
-    internal interface IItemRepository
-    {
-    }
+    Task<Item?> GetByIdAsync(int id);
+    Task<IEnumerable<Item>> GetAllAsync();
+    Task AddAsync(Item item);
+    Task UpdateAsync(Item item);
+    Task DeleteAsync(int id);
 }

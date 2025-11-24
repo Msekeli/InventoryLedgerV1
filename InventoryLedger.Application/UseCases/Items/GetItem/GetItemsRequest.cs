@@ -1,12 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace InventoryLedger.Application.UseCases.Items.GetItems;
 
-namespace InventoryLedger.Application.UseCases.Items.GetItem
+public class GetItemsRequest
 {
-    internal class GetItemsRequest
-    {
-    }
 }

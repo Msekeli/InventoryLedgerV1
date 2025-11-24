@@ -1,12 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace InventoryLedger.Application.DTOs;
 
-namespace InventoryLedger.Application.DTOs
+public class ItemDto
 {
-    internal class ItemDto
-    {
-    }
+    public int Id { get; set; }
+    public string Sku { get; set; } = string.Empty;
+    public string Name { get; set; } = string.Empty;
+    public decimal UnitPrice { get; set; }
+    public int LowStockThreshold { get; set; }
+    public int CurrentQuantity { get; set; }
 }
+

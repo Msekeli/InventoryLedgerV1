@@ -1,12 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace InventoryLedger.Application.UseCases.Transactions.RecordTransaction;
 
-namespace InventoryLedger.Application.UseCases.Transections.RecordTransaction
+public class RecordTransactionRequest
 {
-    internal class RecordTransactionRequest
-    {
-    }
+    public int ItemId { get; set; }
+    public int QuantityChange { get; set; }
+    public string Notes { get; set; } = string.Empty;
 }

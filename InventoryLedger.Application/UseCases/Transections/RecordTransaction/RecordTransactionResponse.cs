@@ -1,12 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace InventoryLedger.Application.UseCases.Transactions.RecordTransaction;
 
-namespace InventoryLedger.Application.UseCases.Transections.RecordTransaction
+public class RecordTransactionResponse
 {
-    internal class RecordTransactionResponse
-    {
-    }
+    public bool Success { get; set; }
 }

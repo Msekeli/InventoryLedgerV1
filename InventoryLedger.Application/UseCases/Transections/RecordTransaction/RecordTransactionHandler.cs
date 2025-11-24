@@ -1,12 +1,19 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using InventoryLedger.Domain.Interfaces;
 
-namespace InventoryLedger.Application.UseCases.Transections.RecordTransaction
+namespace InventoryLedger.Application.UseCases.Transactions.RecordTransaction;
+
+public class RecordTransactionHandler
 {
-    internal class RecordTransactionHandler
+    private readonly IStockTransactionRepository _transactionRepository;
+
+    public RecordTransactionHandler(IStockTransactionRepository transactionRepository)
     {
+        _transactionRepository = transactionRepository;
+    }
+
+    public async Task<RecordTransactionResponse> HandleAsync(RecordTransactionRequest request)
+    {
+        // Implementation later
+        return new RecordTransactionResponse();
     }
 }

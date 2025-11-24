@@ -1,12 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace InventoryLedger.Application.UseCases.Items.CreateItem;
 
-namespace InventoryLedger.Application.UseCases.Items.CreateItem
+public class CreateItemResponse
 {
-    internal class CreateItemResponse
-    {
-    }
+    public int ItemId { get; set; }
 }

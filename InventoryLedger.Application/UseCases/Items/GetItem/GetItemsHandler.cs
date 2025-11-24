@@ -1,12 +1,18 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using InventoryLedger.Domain.Interfaces;
 
-namespace InventoryLedger.Application.UseCases.Items.GetItem
+namespace InventoryLedger.Application.UseCases.Items.GetItems;
+
+public class GetItemsHandler
 {
-    internal class GetItemsHandler
+    private readonly IItemRepository _itemRepository;
+
+    public GetItemsHandler(IItemRepository itemRepository)
     {
+        _itemRepository = itemRepository;
+    }
+
+    public async Task<GetItemsResponse> HandleAsync(GetItemsRequest request)
+    {
+        return new GetItemsResponse();
     }
 }

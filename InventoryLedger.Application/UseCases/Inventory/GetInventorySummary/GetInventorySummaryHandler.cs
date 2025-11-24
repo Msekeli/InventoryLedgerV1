@@ -1,12 +1,24 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using InventoryLedger.Application.DTOs;
+using InventoryLedger.Domain.Interfaces;
 
-namespace InventoryLedger.Application.UseCases.Inventory.GetInventorySummary
+namespace InventoryLedger.Application.UseCases.Inventory.GetInventorySummary;
+
+public class GetInventorySummaryHandler
 {
-    internal class GetInventorySummaryHandler
+    private readonly IItemRepository _itemRepository;
+    private readonly IStockTransactionRepository _transactionRepository;
+
+    public GetInventorySummaryHandler(
+        IItemRepository itemRepository,
+        IStockTransactionRepository transactionRepository)
     {
+        _itemRepository = itemRepository;
+        _transactionRepository = transactionRepository;
+    }
+
+    public async Task<GetInventorySummaryResponse> HandleAsync(GetInventorySummaryRequest request)
+    {
+        // Implementation later
+        return new GetInventorySummaryResponse();
     }
 }

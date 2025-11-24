@@ -1,12 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using InventoryLedger.Domain.Entities;
 
-namespace InventoryLedger.Domain.Interfaces
+namespace InventoryLedger.Domain.Interfaces;
+
+public interface IStockTransactionRepository
 {
-    internal interface IStockTransactionRepository
-    {
-    }
+    Task<IEnumerable<StockTransaction>> GetByItemIdAsync(int itemId);
+    Task AddAsync(StockTransaction transaction);
+    Task<int> GetCurrentQuantityAsync(int itemId);
 }

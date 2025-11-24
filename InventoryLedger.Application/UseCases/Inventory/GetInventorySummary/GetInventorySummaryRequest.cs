@@ -1,12 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace InventoryLedger.Application.UseCases.Inventory.GetInventorySummary;
 
-namespace InventoryLedger.Application.UseCases.Inventory.GetInventorySummary
+public class GetInventorySummaryRequest
 {
-    internal class GetInventorySummaryRequest
-    {
-    }
 }

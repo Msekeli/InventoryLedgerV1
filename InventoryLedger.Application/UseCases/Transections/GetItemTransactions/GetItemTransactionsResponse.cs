@@ -1,12 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using InventoryLedger.Application.DTOs;
 
-namespace InventoryLedger.Application.UseCases.Transections.GetItemTransactions
+namespace InventoryLedger.Application.UseCases.Transactions.GetItemTransactions;
+
+public class GetItemTransactionsResponse
 {
-    internal class GetItemTransactionsResponse
-    {
-    }
+    public IEnumerable<StockTransactionDto> Transactions { get; set; }
+        = new List<StockTransactionDto>();
 }
+

@@ -1,12 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using InventoryLedger.Application.DTOs;
 
-namespace InventoryLedger.Application.UseCases.Inventory.GetInventorySummary
+namespace InventoryLedger.Application.UseCases.Inventory.GetInventorySummary;
+
+public class GetInventorySummaryResponse
 {
-    internal class GetInventorySummaryResponse
-    {
-    }
+    public IEnumerable<InventorySummaryDto> Items { get; set; }
+        = new List<InventorySummaryDto>();
 }
+

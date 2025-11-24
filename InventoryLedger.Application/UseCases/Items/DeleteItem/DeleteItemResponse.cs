@@ -1,12 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace InventoryLedger.Application.UseCases.Items.DeleteItem;
 
-namespace InventoryLedger.Application.UseCases.Items.DeleteItem
+public class DeleteItemResponse
 {
-    internal class DeleteItemResponse
-    {
-    }
+    public bool Success { get; set; }
 }
